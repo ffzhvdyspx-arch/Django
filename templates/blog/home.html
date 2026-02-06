@@ -1,0 +1,11 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h1>Welcome</h1>
+<p>Hi, I'm George, an 18-year-old university student.</p>
+
+{% for post in posts %}
+<h3><a href="{{ post.get_absolute_url }}">{{ post.title }}</a></h3>
+<p>{{ post.content|truncatewords:25 }}</p>
+{% endfor %}
+{% endblock %}
